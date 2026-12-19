@@ -1,7 +1,7 @@
 class Xtunnel < Formula
   desc "Lightweight ngrok alternative tunnel utility"
   homepage "https://xtunnel.ru"
-  version "4.3.1"
+  version "4.4.0"
   # xtunnel CLI is a proprietary commercial product; no SPDX identifier applies.
   # `:cannot_represent` is Homebrew's documented value for licenses that can't be
   # expressed in SPDX terms (commercial / EULA-only); avoids `brew audit --strict`
@@ -10,11 +10,11 @@ class Xtunnel < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://dl.xtunnel.ru/v4.3.1/xtunnel-v4.3.1-osx-arm64.tar.gz"
-      sha256 "d374cecc9d13ab5c42714199f5ecbe00885b27bc502fda7b18417595e9fe988d"
+      url "https://dl.xtunnel.ru/v4.4.0/xtunnel-v4.4.0-osx-arm64.tar.gz"
+      sha256 "5a982dddcec3105b796f8b113a834a16d65e7f103b64ce68f844d915a16ec04b"
     else
-      url "https://dl.xtunnel.ru/v4.3.1/xtunnel-v4.3.1-osx-x64.tar.gz"
-      sha256 "ec1a5da2ea7f9a9818cda00e28e18bec3051a551f82b02c82b8f444d014bd32e"
+      url "https://dl.xtunnel.ru/v4.4.0/xtunnel-v4.4.0-osx-x64.tar.gz"
+      sha256 "6310a56d7aa97d586b43231f1589863200df6dab3e40daf91a75fbd21356fcc0"
     end
   end
 
@@ -29,12 +29,12 @@ class Xtunnel < Formula
   # available via manual tarball install from dl.xtunnel.ru.
   on_linux do
     if Hardware::CPU.intel?
-      url "https://dl.xtunnel.ru/v4.3.1/xtunnel-v4.3.1-linux-x64.tar.gz"
-      sha256 "45beb7e97ac9a0b96840e70c047400e8bf6662fffc2a5e378b0526ff9c5cd584"
+      url "https://dl.xtunnel.ru/v4.4.0/xtunnel-v4.4.0-linux-x64.tar.gz"
+      sha256 "917f27586d956cfca46b780b94557a2acc16573e0ee1a2b49690fec925bb2360"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       # ARM64 / aarch64 — Raspberry Pi 4+, AWS Graviton, Linux on Apple Silicon, etc.
-      url "https://dl.xtunnel.ru/v4.3.1/xtunnel-v4.3.1-linux-arm64.tar.gz"
-      sha256 "f32d932913b013575addab0be6e650c849db979b3a6ddff3836e1611ea95b10e"
+      url "https://dl.xtunnel.ru/v4.4.0/xtunnel-v4.4.0-linux-arm64.tar.gz"
+      sha256 "583324129bc9a32d87653354d38598f3d48e5aa198a8fb59dfdddc0e493508bc"
     else
       odie "xtunnel Homebrew formula supports Linux x86_64 and arm64 only. " \
            "Use manual tarball install from https://dl.xtunnel.ru/v#{version}/ for this architecture."
